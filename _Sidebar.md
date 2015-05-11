@@ -29,7 +29,7 @@
 * Partials (`_include`)
   * Head (page metadata, stylesheets, etc.)
     * [[Open Graph integration|Open-Graph-integration]]
-  * google-analytics.html
+  * [[google-analytics]]
   * Header (Navbar)
   * Footer
   * Sub-page navigation (tab-bars)

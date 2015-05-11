@@ -39,6 +39,3 @@
     * Construction
     * logo.svg
     * ROT13-encrypted email address
-      * ROT13-email-nobreak.html
-      * ROT13-email-wrap.html
-      * ROT13-email.html

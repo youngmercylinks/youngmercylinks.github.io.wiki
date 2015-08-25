@@ -12,7 +12,7 @@ If you want to make a new page, there are three types you can make:
 - Info pages
 - Blog posts
 
-Create a file written in Markdown with the correct front matter, and [[named correctly|Submission guidelines#Filenames]], then send it to a site manager. Make sure you tell them if you want any [[shortlinks|Submission guidelines#Permalinks]] or have any requests for the [[permalink|Submission guidelines#Permalinks]], and don't forget to include any images you want.
+Create a file written in Markdown with the correct front matter, and [[named correctly|Submission guidelines#filenames]], then send it to a site manager. Make sure you tell them if you want any [[shortlinks|Submission guidelines#shortlinks]] or have any requests for the [[permalink|Submission guidelines#permalinks]], and don't forget to include any images you want.
 
 ### Event pages
 These pages will appear in the list on the 'Events' page (accessible from the navigation bar) and under certain circumstances, on the home page. Use this type of page if you want to announce or provide information, directions, speakers, etc. for an event, especially *before* the event has occurred. If there is no corresponding info page, then event pages can have a shortink if necessary.

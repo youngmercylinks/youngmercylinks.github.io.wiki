@@ -20,7 +20,7 @@ These pages will appear in the list on the ['Events' page](http://yml.org.au/eve
 ### Info pages
 These pages aren't accessible from within the site navigation, but they can be linked to from within an event page, or a blog post. Use these to provide further information from an evening, like links to other organisations or follow-ups from the event. These are particularly useful *after* an event has occurred. These pages can also have a shortlink.
 
-## Blog posts
+### Blog posts
 Blog posts are for updates and articles, e.g.: announcing a future event that hasn't be developed yet, or reflecting on an event that's occurred, or to discuss events or programs that aren't hosted by YML. Blog posts are available on the ['Blog' page](http://yml.org.au/blog.html) and can be subscribed to by RSS, so they can't be altered after they're published, and they should be current. Blog posts can't have shortlinks, and shouldn't be used as a resource for people to get important information about events.
 
 ## Front matter
